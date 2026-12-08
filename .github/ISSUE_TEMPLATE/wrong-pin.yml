@@ -1,0 +1,31 @@
+name: Report a wrong or missing pin
+description: A pin is misplaced, is not a chautari, has the wrong status, or a chautari is missing.
+title: "Wrong pin: "
+labels: ["data feedback"]
+body:
+  - type: input
+    id: pin
+    attributes:
+      label: Which pin?
+      description: Filled in for you when you use "Report a problem" on a pin. For a missing chautari, give its location or coordinates.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - It is not a chautari
+        - It is in the wrong place
+        - The status is wrong (intact, threatened or cut down)
+        - The tree is wrong (bar, pipal or both)
+        - The name or district is wrong
+        - A chautari is missing from the map
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should it say instead? A photo link helps a lot.

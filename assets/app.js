@@ -110,7 +110,7 @@
     const src = p.source === 'osm' ? `From <a href="${esc(p.osm_url)}" target="_blank" rel="noopener">OpenStreetMap</a>` :
       p.source === 'commons' ? `From <a href="${esc(p.photo_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>` :
       p.source === 'demo' ? 'Sample pin for the preview' : 'Community submission';
-    const photo = /^https:\/\/upload\.wikimedia\.org\//.test(p.photo || '') ?
+    const photo = /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(p.photo || '') ?
       `<a href="${esc(p.photo_page)}" target="_blank" rel="noopener"><img class="photo" src="${esc(p.photo)}" alt="${esc(title)}" loading="lazy" onerror="this.remove()"></a>${p.photo_credit ? `<p class="credit">Photo: ${esc(p.photo_credit)}</p>` : ''}` : '';
     const el = document.createElement('div');
     el.className = 'pop';
@@ -118,9 +118,17 @@
       <div class="tags">${tags}</div>
       ${p.note ? `<p>${esc(p.note)}</p>` : ''}
       <p class="meta">${p.district ? esc(p.district) + ' district · ' : ''}<span class="coords">${lat.toFixed(5)}, ${lon.toFixed(5)}</span><br>${src}</p>
-      <button type="button">Copy coordinates</button>`;
+      <button type="button">Copy coordinates</button><a class="report" target="_blank" rel="noopener" href="${esc(reportUrl(p, lat, lon))}">Report a problem</a>`;
     el.querySelector('button').addEventListener('click', (e) => copy(`${lat.toFixed(6)}, ${lon.toFixed(6)}`, e.target));
     return el;
+  }
+  function reportUrl(p, lat, lon) {
+    const q = new URLSearchParams({
+      template: 'wrong-pin.yml',
+      title: `Wrong pin: ${p.name || p.id}`,
+      pin: `${p.id} · ${p.name || 'unnamed'} · ${lat.toFixed(5)}, ${lon.toFixed(5)}`,
+    });
+    return 'https://github.com/Nishani53/chautari-atlas/issues/new?' + q.toString();
   }
   function copy(text, btn) {
     const done = (msg) => { btn.textContent = msg; setTimeout(() => { btn.textContent = 'Copy coordinates'; }, 1600); };

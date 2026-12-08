@@ -80,7 +80,11 @@ def main():
             caption = strip_html(meta.get("ObjectName", {}).get("value")) or re.sub(r"\.\w+$", "", title)
             desc = strip_html(meta.get("ImageDescription", {}).get("value"))
             text = f"{caption} {desc}"
-            if not re.search(r"chautar|चौतार|pipal|peepal|banyan|\bbar\b", text, re.I):
+            # The file name itself must say chautari; descriptions mention it too loosely.
+            if not re.search(r"chautar|चौतार", title, re.I) or re.search(r"\.(png|svg|gif|tif|pdf)$", title, re.I):
+                continue
+            # Martin Chautari is an institute, and Chautara is also a town in Sindhupalchok.
+            if re.search(r"martin.chautari|chautara,|chautara bazaa?r|chautara municipality", title, re.I):
                 continue
             feats.append({
                 "type": "Feature",
@@ -89,7 +93,7 @@ def main():
                     "id": f"commons-{p['pageid']}",
                     "name": caption[:90],
                     "name_ne": "",
-                    "kind": "chautari" if re.search(r"chautar|चौतार", text, re.I) else "tree_candidate",
+                    "kind": "chautari",
                     "status": "intact",
                     # Only trust strong words for the tree; "bar" alone is too common in captions.
                     "species": species_of({"name": re.sub(r"\\bbar\\b", "", text, flags=re.I)}),
