@@ -3,34 +3,9 @@
  "metadata": {
   "source": "Wikimedia Commons (each photo under its own licence)",
   "fetched": "2026-12-08",
-  "count": 8
+  "count": 2
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.3247,
-     27.6588
-    ]
-   },
-   "properties": {
-    "id": "commons-108737644",
-    "name": "Bhaidegaha Temple Patan Durbar Square Mangal Bazaar Patan Lalitpur Nepal Rajesh Dhungana (",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "commons",
-    "note": "Bhaidegha Temple located in the Patan Durbar premises of Lalitpur district. The temple was destroyed by the 1986 and 1990 earthquakes. The pagoda style of the temple was very artistic. It was rebuilt into a dome. The temple is currently being rebuilt. After the death of King Sidd",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%282%29.jpg/960px-Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_(2).jpg",
-    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -61,81 +36,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.0026,
-     27.1554
-    ]
-   },
-   "properties": {
-    "id": "commons-114354331",
-    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (2)",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "bar",
-    "district": "Bara",
-    "verified": false,
-    "source": "commons",
-    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%282%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(2).jpg",
-    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.717941,
-     27.773848
-    ]
-   },
-   "properties": {
-    "id": "commons-53132480",
-    "name": "Chautara, Sindhpalchok - panoramio",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "commons",
-    "note": "Chautara, Sindhpalchok",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chautara%2C_Sindhpalchok_-_panoramio.jpg/960px-Chautara%2C_Sindhpalchok_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Chautara,_Sindhpalchok_-_panoramio.jpg",
-    "photo_credit": "aabhash · CC BY-SA 3.0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.71825,
-     27.826172
-    ]
-   },
-   "properties": {
-    "id": "commons-56725684",
-    "name": "Aphodius irregularis Westwood, 1839 (30838433342)",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "commons",
-    "note": "Family: Aphodiidae (Scarabaeidae) Size: 6.6 mm Location: Nepal, 12 km N of Chautara, Mt. Choche, 3000 m leg. F.Kleinfeld, 11.IV.1979, det. J.Schoenfeld, 1980; Coll. J.Schoenfeld Photo: U.Schmidt, 2016",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aphodius_irregularis_Westwood%2C_1839_%2830838433342%29.png/960px-Aphodius_irregularis_Westwood%2C_1839_%2830838433342%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Aphodius_irregularis_Westwood,_1839_(30838433342).png",
-    "photo_credit": "Udo Schmidt from Deutschland · CC BY-SA 2.0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      80.496949,
      29.430278
     ]
@@ -154,56 +54,6 @@
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/School_building_and_the_Var_Pipal_Chautari.jpg/960px-School_building_and_the_Var_Pipal_Chautari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "photo_page": "https://commons.wikimedia.org/wiki/File:School_building_and_the_Var_Pipal_Chautari.jpg",
     "photo_credit": "Nirajan pant · CC BY-SA 4.0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     80.578687,
-     28.879003
-    ]
-   },
-   "properties": {
-    "id": "commons-82725565",
-    "name": "Godavari Kailali 7",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "bar_pipal",
-    "district": "Kailali",
-    "verified": false,
-    "source": "commons",
-    "note": "गोदावरीमा अवस्थित पिपल चौतारी, गोदावरी, कैलाली",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Godavari_Kailali_7.jpg/960px-Godavari_Kailali_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Godavari_Kailali_7.jpg",
-    "photo_credit": "Janak Bhatta · CC BY 3.0"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.321396,
-     27.690809
-    ]
-   },
-   "properties": {
-    "id": "commons-89257653",
-    "name": "Martin Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kathmandu",
-    "verified": false,
-    "source": "commons",
-    "note": "This image covers a spectacular view of Martin Chautari premises, 27 Jeet Jung Marg, Thapathali, Kathmandu",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/82/Martin_Chautari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Martin_Chautari.jpg",
-    "photo_credit": "Amianogassi710 · CC BY-SA 4.0"
    }
   }
  ]

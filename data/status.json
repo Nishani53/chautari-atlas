@@ -3,11 +3,11 @@
  "sources": {
   "OpenStreetMap": {
    "last_success": "2026-12-08",
-   "count": 671
+   "count": 577
   },
   "Wikimedia Commons": {
    "last_success": "2026-12-08",
-   "count": 8
+   "count": 2
   }
  }
 }

@@ -3,55 +3,9 @@
  "metadata": {
   "source": "OpenStreetMap contributors, ODbL 1.0",
   "fetched": "2026-12-08",
-  "count": 671
+  "count": 577
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.996572,
-     27.304154
-    ]
-   },
-   "properties": {
-    "id": "osm-n10171548717",
-    "name": "Chautari Khaja Ghar",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhuli",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/10171548717",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     81.018481,
-     28.62511
-    ]
-   },
-   "properties": {
-    "id": "osm-n10216874332",
-    "name": "chautaro jagatpur,kailali",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kailali",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/10216874332",
-    "note": ""
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -287,52 +241,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.37532,
-     28.221173
-    ]
-   },
-   "properties": {
-    "id": "osm-n11736685795",
-    "name": "Thapa Chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lamjung",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/11736685795",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.374223,
-     28.220275
-    ]
-   },
-   "properties": {
-    "id": "osm-n11736712278",
-    "name": "Kamini Chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lamjung",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/11736712278",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      83.271984,
      27.478568
     ]
@@ -348,29 +256,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/11799285868",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.770561,
-     28.178513
-    ]
-   },
-   "properties": {
-    "id": "osm-n11991379121",
-    "name": "Bichari Chautara BHCC",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Syangja",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/11991379121",
     "note": ""
    }
   },
@@ -540,121 +425,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.384151,
-     27.655147
-    ]
-   },
-   "properties": {
-    "id": "osm-n13141930757",
-    "name": "Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Chitwan",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/13141930757",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     82.803427,
-     27.879797
-    ]
-   },
-   "properties": {
-    "id": "osm-n13277183140",
-    "name": "Shyamlaal Chautari",
-    "name_ne": "श्यामलाल चौतारी",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dang",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/13277183140",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     82.806773,
-     27.882362
-    ]
-   },
-   "properties": {
-    "id": "osm-n13277183145",
-    "name": "Bhutah Khola Chautari",
-    "name_ne": "भुताह खोला चौतारी",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Pyuthan",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/13277183145",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     82.861377,
-     27.907097
-    ]
-   },
-   "properties": {
-    "id": "osm-n13279352747",
-    "name": "Dadagaun Chautari",
-    "name_ne": "डाँडा गाउँ चौतारी",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Arghakhanchi",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/13279352747",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     82.86135,
-     27.906659
-    ]
-   },
-   "properties": {
-    "id": "osm-n13279352748",
-    "name": "Tal Chautari",
-    "name_ne": "ताल चौतारी",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Arghakhanchi",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/13279352748",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      82.83243,
      27.925365
     ]
@@ -693,6 +463,75 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/13282616006",
+    "note": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.945764,
+     28.205558
+    ]
+   },
+   "properties": {
+    "id": "osm-n13913606193",
+    "name": "Pitri Chautara",
+    "name_ne": "पितृ चौतारा",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kaski",
+    "verified": false,
+    "source": "osm",
+    "osm_url": "https://www.openstreetmap.org/node/13913606193",
+    "note": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.410791,
+     27.652543
+    ]
+   },
+   "properties": {
+    "id": "osm-n14061119419",
+    "name": "Pipaltree",
+    "name_ne": "",
+    "kind": "tree_candidate",
+    "status": "intact",
+    "species": "pipal",
+    "district": "Bhaktapur",
+    "verified": false,
+    "source": "osm",
+    "osm_url": "https://www.openstreetmap.org/node/14061119419",
+    "note": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.251886,
+     27.706782
+    ]
+   },
+   "properties": {
+    "id": "osm-n14073012706",
+    "name": "Pipaltree",
+    "name_ne": "",
+    "kind": "tree_candidate",
+    "status": "intact",
+    "species": "pipal",
+    "district": "Kathmandu",
+    "verified": false,
+    "source": "osm",
+    "osm_url": "https://www.openstreetmap.org/node/14073012706",
     "note": ""
    }
   },
@@ -2173,29 +2012,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.441102,
-     27.701008
-    ]
-   },
-   "properties": {
-    "id": "osm-n3392094057",
-    "name": "hatbazaar chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Chitwan",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/3392094057",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      84.437305,
      27.691294
     ]
@@ -2257,29 +2073,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/3392364618",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.434562,
-     27.704145
-    ]
-   },
-   "properties": {
-    "id": "osm-n3392364619",
-    "name": "Sami Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Chitwan",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/3392364619",
     "note": ""
    }
   },
@@ -2395,29 +2188,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/3494432344",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     87.343534,
-     26.97486
-    ]
-   },
-   "properties": {
-    "id": "osm-n3527857250",
-    "name": "Char Chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhankuta",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/3527857250",
     "note": ""
    }
   },
@@ -2771,29 +2541,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     83.950665,
-     28.195987
-    ]
-   },
-   "properties": {
-    "id": "osm-n4158677039",
-    "name": "view to pokhara (Tiju ko Chautara)",
-    "name_ne": "भिउ टु पोखरा पोइन्ट",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4158677039",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      83.986342,
      28.241645
     ]
@@ -2955,29 +2702,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     88.029454,
-     26.636204
-    ]
-   },
-   "properties": {
-    "id": "osm-n4369061651",
-    "name": "stone ko chautaro(bus waiting) border 5",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Jhapa",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4369061651",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      88.023996,
      26.634521
     ]
@@ -2993,29 +2717,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/4369061653",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.078829,
-     28.149633
-    ]
-   },
-   "properties": {
-    "id": "osm-n4397020256",
-    "name": "Banjarni Chautara Chowk",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4397020256",
     "note": ""
    }
   },
@@ -3070,52 +2771,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.574208,
-     27.601806
-    ]
-   },
-   "properties": {
-    "id": "osm-n4465023090",
-    "name": "Bar Pipal Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "bar_pipal",
-    "district": "Kavrepalanchowk",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4465023090",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.574574,
-     27.601499
-    ]
-   },
-   "properties": {
-    "id": "osm-n4484927389",
-    "name": "Pipal Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Kavrepalanchowk",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4484927389",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      85.415552,
      27.73283
     ]
@@ -3131,29 +2786,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/4527903449",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.541778,
-     27.670843
-    ]
-   },
-   "properties": {
-    "id": "osm-n4550761692",
-    "name": "Gurauchaur Chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Chitwan",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4550761692",
     "note": ""
    }
   },
@@ -3231,21 +2863,21 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.470335,
-     28.08294
+     84.109188,
+     28.114814
     ]
    },
    "properties": {
-    "id": "osm-n4900779722",
-    "name": "chautara bus station",
+    "id": "osm-n4780495875",
+    "name": "Sundar Chautara",
     "name_ne": "",
     "kind": "chautari",
     "status": "intact",
     "species": "unknown",
-    "district": "Lamjung",
+    "district": "Kaski",
     "verified": false,
     "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/4900779722",
+    "osm_url": "https://www.openstreetmap.org/node/4780495875",
     "note": ""
    }
   },
@@ -3484,29 +3116,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.065928,
-     28.163485
-    ]
-   },
-   "properties": {
-    "id": "osm-n5242221348",
-    "name": "Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5242221348",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      84.023719,
      28.192834
     ]
@@ -3545,29 +3154,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/5242388583",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.321415,
-     27.691077
-    ]
-   },
-   "properties": {
-    "id": "osm-n5285883121",
-    "name": "Martin Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kathmandu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5285883121",
     "note": ""
    }
   },
@@ -3944,29 +3530,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.087733,
-     28.142339
-    ]
-   },
-   "properties": {
-    "id": "osm-n5457998205",
-    "name": "Pipal Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5457998205",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      84.08843,
      28.143953
     ]
@@ -4074,29 +3637,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/5472132075",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.990188,
-     28.177845
-    ]
-   },
-   "properties": {
-    "id": "osm-n5472155123",
-    "name": "Chautari Khaja Ghar",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5472155123",
     "note": ""
    }
   },
@@ -4281,29 +3821,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/5517629164",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.083997,
-     28.137414
-    ]
-   },
-   "properties": {
-    "id": "osm-n5517629170",
-    "name": "Chautari Khaja Ghar",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5517629170",
     "note": ""
    }
   },
@@ -4818,8 +4335,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     83.980111,
-     28.234521
+     83.980078,
+     28.234527
     ]
    },
    "properties": {
@@ -4833,29 +4350,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/5571310831",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.102327,
-     28.118061
-    ]
-   },
-   "properties": {
-    "id": "osm-n5580150202",
-    "name": "Jana Chautara Metal",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5580150202",
     "note": ""
    }
   },
@@ -5209,29 +4703,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.307668,
-     27.613491
-    ]
-   },
-   "properties": {
-    "id": "osm-n5619165823",
-    "name": "cheda pipal bot chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5619165823",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      83.98236,
      28.23875
     ]
@@ -5270,29 +4741,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/5760423285",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     86.879415,
-     26.761616
-    ]
-   },
-   "properties": {
-    "id": "osm-n5829141888",
-    "name": "Peepal Chautari/ Chowk",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Udayapur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/5829141888",
     "note": ""
    }
   },
@@ -5822,29 +5270,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/6052834349",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.67594,
-     28.31955
-    ]
-   },
-   "properties": {
-    "id": "osm-n6052834828",
-    "name": "Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Parbat",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/6052834828",
     "note": ""
    }
   },
@@ -7877,29 +7302,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     83.940346,
-     28.23834
-    ]
-   },
-   "properties": {
-    "id": "osm-n6176110788",
-    "name": "Pandeli Park",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/6176110788",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      82.334516,
      28.014818
     ]
@@ -7915,29 +7317,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/6250874388",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     82.228412,
-     29.303884
-    ]
-   },
-   "properties": {
-    "id": "osm-n6316035489",
-    "name": "urthu chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Jumla",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/6316035489",
     "note": ""
    }
   },
@@ -8145,29 +7524,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/6516177031",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.928252,
-     28.007648
-    ]
-   },
-   "properties": {
-    "id": "osm-n6765651069",
-    "name": "Baruwal Chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhading",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/6765651069",
     "note": ""
    }
   },
@@ -12247,29 +11603,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.331592,
-     29.364732
-    ]
-   },
-   "properties": {
-    "id": "osm-n7016049697",
-    "name": "Saredeu Pipal Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Bajura",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/7016049697",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      83.9765,
      28.229627
     ]
@@ -12730,29 +12063,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.148098,
-     27.927678
-    ]
-   },
-   "properties": {
-    "id": "osm-n7940743886",
-    "name": "Sunchapa chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Nuwakot",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/7940743886",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      85.905328,
      27.234197
     ]
@@ -12791,29 +12101,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/8041928607",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.480623,
-     28.181791
-    ]
-   },
-   "properties": {
-    "id": "osm-n8180637618",
-    "name": "Chautara boder",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lamjung",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/8180637618",
     "note": ""
    }
   },
@@ -13397,29 +12684,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.712927,
-     27.778889
-    ]
-   },
-   "properties": {
-    "id": "osm-n9574584151",
-    "name": "Chautara SangachokGadhi Municipality Office",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/9574584151",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      85.282902,
      27.673759
     ]
@@ -13435,29 +12699,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/9585008125",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.264234,
-     27.668536
-    ]
-   },
-   "properties": {
-    "id": "osm-n9612848941",
-    "name": "kalikasthan Chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kathmandu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/9612848941",
     "note": ""
    }
   },
@@ -13527,52 +12768,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/9748377698",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.711207,
-     27.780479
-    ]
-   },
-   "properties": {
-    "id": "osm-n9783640035",
-    "name": "Chautara Hospital Sindhupalchok",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/9783640035",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.718608,
-     27.772138
-    ]
-   },
-   "properties": {
-    "id": "osm-n9783640046",
-    "name": "Chautara Basic Health Facility Center Ward no. 5",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/node/9783640046",
     "note": ""
    }
   },
@@ -13673,75 +12868,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     87.338374,
-     26.961945
-    ]
-   },
-   "properties": {
-    "id": "osm-w1000548414",
-    "name": "Ghumaune chautara-Chuwabung phongsuwa",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhankuta",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1000548414",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     82.125037,
-     28.196402
-    ]
-   },
-   "properties": {
-    "id": "osm-w1002686782",
-    "name": "Gogane Chautari",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dang",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1002686782",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.10384,
-     28.120011
-    ]
-   },
-   "properties": {
-    "id": "osm-w1013642257",
-    "name": "Rajachautara - Dhodbesi Road",
-    "name_ne": "राजाचौतारा - ढोडबेशी सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1013642257",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      81.669558,
      28.634304
     ]
@@ -13788,190 +12914,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.69991,
-     27.808082
-    ]
-   },
-   "properties": {
-    "id": "osm-w1037499329",
-    "name": "Chautara - Syaule Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1037499329",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.711833,
-     27.777821
-    ]
-   },
-   "properties": {
-    "id": "osm-w1038729156",
-    "name": "Naubise-Chautara-Melamchi Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1038729156",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.707369,
-     27.799967
-    ]
-   },
-   "properties": {
-    "id": "osm-w1039810687",
-    "name": "Chautara - Syaule Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1039810687",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.73247,
-     27.760911
-    ]
-   },
-   "properties": {
-    "id": "osm-w1046823437",
-    "name": "Chautara - Dolalghat Highway",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1046823437",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.312747,
-     27.630445
-    ]
-   },
-   "properties": {
-    "id": "osm-w1051634524",
-    "name": "Chautara Nakkhu Khola Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1051634524",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.10591,
-     28.119187
-    ]
-   },
-   "properties": {
-    "id": "osm-w1117776654",
-    "name": "Rajachautara - Dhodbesi Road",
-    "name_ne": "राजाचौतारा - ढोडबेशी सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1117776654",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.107057,
-     28.117386
-    ]
-   },
-   "properties": {
-    "id": "osm-w1117776655",
-    "name": "Rajachautara - Dhodbesi Road",
-    "name_ne": "राजाचौतारा - ढोडबेशी सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1117776655",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     87.343791,
-     26.972406
-    ]
-   },
-   "properties": {
-    "id": "osm-w1132632325",
-    "name": "Buss park-Hulak tol-Char chautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhankuta",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1132632325",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      82.290023,
      28.115822
     ]
@@ -13987,305 +12929,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/way/1162829504",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.079557,
-     28.033194
-    ]
-   },
-   "properties": {
-    "id": "osm-w1227190131",
-    "name": "Bel Chautara Solar",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Tanahu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1227190131",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.083209,
-     28.034603
-    ]
-   },
-   "properties": {
-    "id": "osm-w1232944554",
-    "name": "Belchautara  ( Chilechaur )",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Tanahu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1232944554",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.374973,
-     28.219228
-    ]
-   },
-   "properties": {
-    "id": "osm-w1263211533",
-    "name": "Sahukhet-Kamini Chautara-Tilbari Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lamjung",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1263211533",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.081227,
-     28.037811
-    ]
-   },
-   "properties": {
-    "id": "osm-w1274770088",
-    "name": "Belchautara",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Tanahu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1274770088",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.07607,
-     28.039959
-    ]
-   },
-   "properties": {
-    "id": "osm-w1348252138",
-    "name": "Belchautara Shav Daha Sthal",
-    "name_ne": "बेल्चौतारा षव डहा स्थल",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Tanahu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/1348252138",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.31836,
-     27.659542
-    ]
-   },
-   "properties": {
-    "id": "osm-w172350575",
-    "name": "Chautari Basti Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/172350575",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.31836,
-     27.659972
-    ]
-   },
-   "properties": {
-    "id": "osm-w172350577",
-    "name": "Chautari Basti Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/172350577",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.344205,
-     27.675611
-    ]
-   },
-   "properties": {
-    "id": "osm-w179564906",
-    "name": "Chautarfi Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kathmandu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/179564906",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.437624,
-     27.702807
-    ]
-   },
-   "properties": {
-    "id": "osm-w180058359",
-    "name": "Chautari Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Chitwan",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/180058359",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.342259,
-     27.6907
-    ]
-   },
-   "properties": {
-    "id": "osm-w184540634",
-    "name": "Chautari Galli",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kathmandu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/184540634",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.739806,
-     27.736146
-    ]
-   },
-   "properties": {
-    "id": "osm-w213277517",
-    "name": "Chautara - Dolalghat Highway",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/213277517",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.716174,
-     27.689592
-    ]
-   },
-   "properties": {
-    "id": "osm-w213277526",
-    "name": "Chautara - Dolalghat Highway",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/213277526",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.709676,
-     27.789081
-    ]
-   },
-   "properties": {
-    "id": "osm-w213284330",
-    "name": "Chautara - Syaule Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/213284330",
     "note": ""
    }
   },
@@ -14317,29 +12960,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.62702,
-     28.064823
-    ]
-   },
-   "properties": {
-    "id": "osm-w252602742",
-    "name": "Pipal Chautari Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Banke",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/252602742",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      85.362576,
      27.127414
     ]
@@ -14355,52 +12975,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/way/310937361",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.718029,
-     27.773096
-    ]
-   },
-   "properties": {
-    "id": "osm-w322666673",
-    "name": "Chautara - Dolalghat Highway",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/322666673",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.749781,
-     28.022784
-    ]
-   },
-   "properties": {
-    "id": "osm-w330494062",
-    "name": "Ghempaseal Chautara Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Gorkha",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/330494062",
     "note": ""
    }
   },
@@ -14455,259 +13029,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.757982,
-     28.022886
-    ]
-   },
-   "properties": {
-    "id": "osm-w340417296",
-    "name": "Ghempaseal Chautara Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Gorkha",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/340417296",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.752758,
-     27.500668
-    ]
-   },
-   "properties": {
-    "id": "osm-w340967056",
-    "name": "Chautara -Krishna Mandir",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kavrepalanchowk",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/340967056",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.788147,
-     28.014627
-    ]
-   },
-   "properties": {
-    "id": "osm-w341084468",
-    "name": "ghempaseal chautara road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Gorkha",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/341084468",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.329656,
-     27.635626
-    ]
-   },
-   "properties": {
-    "id": "osm-w341214510",
-    "name": "Chautara- Harishiddi Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/341214510",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.332876,
-     27.636252
-    ]
-   },
-   "properties": {
-    "id": "osm-w341648406",
-    "name": "Chautara- Harishiddi Marg",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Lalitpur",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/341648406",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.767415,
-     28.022977
-    ]
-   },
-   "properties": {
-    "id": "osm-w342006736",
-    "name": "Ghempaseal Chautara Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Gorkha",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/342006736",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.103885,
-     28.128807
-    ]
-   },
-   "properties": {
-    "id": "osm-w342627468",
-    "name": "Kholachheu-Rajachautara Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/342627468",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.100279,
-     28.116699
-    ]
-   },
-   "properties": {
-    "id": "osm-w342806776",
-    "name": "Rajachautara - Malmul Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/342806776",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.713116,
-     27.77598
-    ]
-   },
-   "properties": {
-    "id": "osm-w342990848",
-    "name": "Chautara - Dolalghat Highway",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/342990848",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.859793,
-     27.90329
-    ]
-   },
-   "properties": {
-    "id": "osm-w343780986",
-    "name": "Dude Adheri Hattiya Chautara Sadak",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhading",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/343780986",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     87.342339,
-     26.964956
-    ]
-   },
-   "properties": {
-    "id": "osm-w346211013",
-    "name": "Buspark-Shriwani-Ghumaune chautara sadak",
-    "name_ne": "बसपार्क - श्रीवाणी - घुमाउने चौतारा सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhankuta",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/346211013",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      87.025628,
      26.748587
     ]
@@ -14723,167 +13044,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/way/362033361",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.998463,
-     28.182932
-    ]
-   },
-   "properties": {
-    "id": "osm-w406837199",
-    "name": "Chautari Marg",
-    "name_ne": "चौतारी मार्ग",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/406837199",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.998009,
-     28.184
-    ]
-   },
-   "properties": {
-    "id": "osm-w421957791",
-    "name": "Chautari Marg",
-    "name_ne": "चौतारी मार्ग",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/421957791",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.99766,
-     28.184251
-    ]
-   },
-   "properties": {
-    "id": "osm-w437140437",
-    "name": "Chautari Marga",
-    "name_ne": "चौतारी मार्ग",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/437140437",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.111697,
-     28.114399
-    ]
-   },
-   "properties": {
-    "id": "osm-w485269674",
-    "name": "Rajakochautara - Dhorbesi Road",
-    "name_ne": "राजाचौतारा - ढोडबेशी सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/485269674",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.106288,
-     28.119082
-    ]
-   },
-   "properties": {
-    "id": "osm-w485277747",
-    "name": "Rajachautara - Dhodbesi Road",
-    "name_ne": "राजाचौतारा - ढोडबेशी सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/485277747",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.105,
-     28.119354
-    ]
-   },
-   "properties": {
-    "id": "osm-w485277748",
-    "name": "Rajachautara - Dhodbesi Road",
-    "name_ne": "राजाचौतारा - ढोडबेशी सडक",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/485277748",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     87.341313,
-     26.968191
-    ]
-   },
-   "properties": {
-    "id": "osm-w499221179",
-    "name": "Chirbire chautara-Zero point",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhankuta",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/499221179",
     "note": ""
    }
   },
@@ -15007,144 +13167,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     85.719424,
-     27.776175
-    ]
-   },
-   "properties": {
-    "id": "osm-w517857916",
-    "name": "Chautara-Naubise Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/517857916",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.712627,
-     27.777849
-    ]
-   },
-   "properties": {
-    "id": "osm-w517857923",
-    "name": "Chautara - Syaule Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Sindhupalchok",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/517857923",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.099527,
-     28.125757
-    ]
-   },
-   "properties": {
-    "id": "osm-w521376450",
-    "name": "Satmuhane-Rajachautara Road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/521376450",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.862426,
-     27.90256
-    ]
-   },
-   "properties": {
-    "id": "osm-w532753158",
-    "name": "Dude Adheri Hattiya Chautara Sadak",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhading",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/532753158",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.859662,
-     27.911543
-    ]
-   },
-   "properties": {
-    "id": "osm-w532762529",
-    "name": "Hattiya Chautara Palpali Gaun Ramko Sadak",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhading",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/532762529",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     84.859335,
-     27.908084
-    ]
-   },
-   "properties": {
-    "id": "osm-w532762530",
-    "name": "Hattiya Chautara Palpali Gaun Ramko Sadak",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dhading",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/532762530",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      83.792455,
      27.532276
     ]
@@ -15214,98 +13236,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.333185,
-     29.358765
-    ]
-   },
-   "properties": {
-    "id": "osm-w750337582",
-    "name": "pipal chautara municipality road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Bajura",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/750337582",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     81.331572,
-     29.363731
-    ]
-   },
-   "properties": {
-    "id": "osm-w750339526",
-    "name": "pipal chautara municipality road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Bajura",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/750339526",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     81.331384,
-     29.367709
-    ]
-   },
-   "properties": {
-    "id": "osm-w754447926",
-    "name": "pipal chautara municipality road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Bajura",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/754447926",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     81.335406,
-     29.372236
-    ]
-   },
-   "properties": {
-    "id": "osm-w754447927",
-    "name": "pipal chautara municipality road",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "pipal",
-    "district": "Bajura",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/754447927",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      81.625178,
      28.599298
     ]
@@ -15321,98 +13251,6 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/way/837589736",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.793064,
-     28.277275
-    ]
-   },
-   "properties": {
-    "id": "osm-w890251386",
-    "name": "Chautari cross path",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/890251386",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.792896,
-     28.277198
-    ]
-   },
-   "properties": {
-    "id": "osm-w890251387",
-    "name": "Chautari main street",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kaski",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/890251387",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     86.026529,
-     27.666795
-    ]
-   },
-   "properties": {
-    "id": "osm-w910771039",
-    "name": "Chautari Danda to Bimirey Marga",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Dolakha",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/910771039",
-    "note": ""
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     85.371649,
-     27.780601
-    ]
-   },
-   "properties": {
-    "id": "osm-w916910706",
-    "name": "Chautara Bridge",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kathmandu",
-    "verified": false,
-    "source": "osm",
-    "osm_url": "https://www.openstreetmap.org/way/916910706",
     "note": ""
    }
   },
