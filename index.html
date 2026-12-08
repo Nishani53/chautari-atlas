@@ -19,9 +19,9 @@
 <body>
 <div class="app">
   <aside class="panel" id="panel" aria-label="Atlas controls">
-    <button class="grip" id="grip" aria-label="Show or hide the panel" aria-expanded="true"></button>
     <header class="head">
-      <img class="hero" src="assets/hero.svg" alt="A bar and pipal tree on a stone chautari, with the Himalaya at sunrise">
+      <img class="hero" src="assets/hero.svg" alt="">
+      <button class="close" id="close-btn" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
       <div class="title">
         <h1>Chautari Atlas</h1>
         <p class="ne" lang="ne">चौतारी एटलस</p>
@@ -86,7 +86,12 @@
     </footer>
   </aside>
 
+  <div class="scrim" id="scrim"></div>
   <main class="mapwrap">
+    <button class="menu-btn" id="menu-btn" aria-controls="panel" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Menu</span>
+    </button>
     <div id="map" role="region" aria-label="Map of chautaris in Nepal"></div>
     <div class="basemaps" role="group" aria-label="Basemap">
       <button data-base="osm" aria-pressed="true">Map</button>

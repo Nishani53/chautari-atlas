@@ -25,8 +25,7 @@
   // ---------- map ----------
   const NEPAL = L.latLngBounds([26.3, 80.0], [30.5, 88.3]);
   const phone = matchMedia('(max-width:760px)').matches;
-  if (phone) $('panel').classList.add('min');
-  const fitOpts = () => (phone ? { paddingTopLeft: [8, 56], paddingBottomRight: [8, 260] } : { padding: [10, 10] });
+  const fitOpts = () => (phone ? { paddingTopLeft: [8, 60], paddingBottomRight: [8, 8] } : { padding: [10, 10] });
   const map = L.map('map', { zoomControl: true, preferCanvas: true, minZoom: 5, maxBounds: NEPAL.pad(0.8), zoomSnap: 0.25 })
     .fitBounds(NEPAL, fitOpts());
   let moved = false;
@@ -190,18 +189,29 @@
   $('q').addEventListener('input', (e) => { clearTimeout(qt); qt = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render(); }, 150); });
   $('district').addEventListener('change', (e) => {
     state.district = e.target.value; render();
+    if (phone && state.district) setDrawer(false);
     if (districtLayer) {
       const hit = districtLayer.getLayers().find((l) => l.feature.properties.district === state.district);
       map.flyToBounds(hit ? hit.getBounds() : NEPAL, { ...fitOpts(), duration: 0.6 });
     }
   });
 
-  const panel = $('panel');
-  $('grip').setAttribute('aria-expanded', String(!panel.classList.contains('min')));
-  $('grip').addEventListener('click', () => {
-    const min = panel.classList.toggle('min');
-    $('grip').setAttribute('aria-expanded', String(!min));
-  });
+  // Phone: the panel is a left drawer. It opens by itself on a first visit.
+  const panel = $('panel'), app = document.querySelector('.app');
+  const setDrawer = (open) => {
+    app.classList.toggle('open', open);
+    $('menu-btn').setAttribute('aria-expanded', String(open));
+    if (phone) panel.toggleAttribute('inert', !open);
+  };
+  $('menu-btn').addEventListener('click', () => setDrawer(true));
+  $('close-btn').addEventListener('click', () => setDrawer(false));
+  $('scrim').addEventListener('click', () => setDrawer(false));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && app.classList.contains('open')) setDrawer(false); });
+  if (phone) {
+    let seen = false;
+    try { seen = !!localStorage.getItem('chautari-drawer-seen'); localStorage.setItem('chautari-drawer-seen', '1'); } catch (e) {}
+    setDrawer(!seen);
+  }
 
   // Add / pick a spot
   const addDlg = $('add-dlg'), aboutDlg = $('about-dlg');
@@ -211,7 +221,7 @@
   addDlg.addEventListener('close', () => { if (addDlg.returnValue === 'pick') startPick(); });
   function startPick() {
     picking = true; $('pickbar').hidden = false; document.querySelector('.mapwrap').classList.add('picking');
-    if (matchMedia('(max-width:760px)').matches) panel.classList.add('min');
+    setDrawer(false);
   }
   function stopPick() { picking = false; $('pickbar').hidden = true; document.querySelector('.mapwrap').classList.remove('picking'); }
   $('pick-cancel').addEventListener('click', stopPick);
