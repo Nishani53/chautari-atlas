@@ -1,1 +1,785 @@
-{"type":"FeatureCollection","metadata":{"source":"Wikimedia Commons (each photo under its own licence)","fetched":null,"count":0},"features":[]}
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "source": "Wikimedia Commons (each photo under its own licence)",
+  "fetched": "2026-12-08",
+  "count": 31
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3247,
+     27.6588
+    ]
+   },
+   "properties": {
+    "id": "commons-108737644",
+    "name": "Bhaidegaha Temple Patan Durbar Square Mangal Bazaar Patan Lalitpur Nepal Rajesh Dhungana (",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Lalitpur",
+    "verified": false,
+    "source": "commons",
+    "note": "Bhaidegha Temple located in the Patan Durbar premises of Lalitpur district. The temple was destroyed by the 1986 and 1990 earthquakes. The pagoda style of the temple was very artistic. It was rebuilt into a dome. The temple is currently being rebuilt. After the death of King Sidd",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%282%29.jpg/960px-Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_(2).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3247,
+     27.6588
+    ]
+   },
+   "properties": {
+    "id": "commons-108737645",
+    "name": "Bhaidegaha Temple Patan Durbar Square Mangal Bazaar Patan Lalitpur Nepal Rajesh Dhungana (",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Lalitpur",
+    "verified": false,
+    "source": "commons",
+    "note": "Bhaidegha Temple located in the Patan Durbar premises of Lalitpur district. The temple was destroyed by the 1986 and 1990 earthquakes. The pagoda style of the temple was very artistic. It was rebuilt into a dome. The temple is currently being rebuilt. After the death of King Sidd",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%283%29.jpg/960px-Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_(3).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.3247,
+     27.6588
+    ]
+   },
+   "properties": {
+    "id": "commons-108737646",
+    "name": "Bhaidegaha Temple Patan Durbar Square Mangal Bazaar Patan Lalitpur Nepal Rajesh Dhungana (",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Lalitpur",
+    "verified": false,
+    "source": "commons",
+    "note": "Bhaidegha Temple located in the Patan Durbar premises of Lalitpur district. The temple was destroyed by the 1986 and 1990 earthquakes. The pagoda style of the temple was very artistic. It was rebuilt into a dome. The temple is currently being rebuilt. After the death of King Sidd",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%281%29.jpg/960px-Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Bhaidegaha_Temple_Patan_Durbar_Square_Mangal_Bazaar_Patan_Lalitpur_Nepal_Rajesh_Dhungana_(1).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988774",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%282%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(2).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988775",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%281%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(1).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988776",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%283%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(3).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988778",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%284%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(4).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988781",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%285%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(5).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988782",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%286%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(6).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988788",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%287%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(7).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     83.0469,
+     27.5518
+    ]
+   },
+   "properties": {
+    "id": "commons-112988795",
+    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kapilvastu",
+    "verified": false,
+    "source": "commons",
+    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%288%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(8).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354331",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (2)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%282%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(2).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354332",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (1)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%281%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(1).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354333",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (3)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%283%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(3).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354337",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (4)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%284%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(4).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354340",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (5)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%285%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(5).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354341",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (6)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%286%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(6).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354346",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (7)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%287%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(7).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354349",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (9)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%289%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(9).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354364",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (8)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%288%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(8).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354366",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (13)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2813%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(13).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354370",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (10)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2810%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(10).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354373",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (15)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2815%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(15).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0026,
+     27.1554
+    ]
+   },
+   "properties": {
+    "id": "commons-114354379",
+    "name": "Gadhimai Temple Gadhimai Kalaiya Bara Nepal Rajesh Dhungana (16)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Bara",
+    "verified": false,
+    "source": "commons",
+    "note": "Gadhimai Devi is located in Gadhimai Municipality-8, about 11 km east of Kalaiya, the district headquarters of Bara district, in the west of Bariyarpur Bazaar. To reach here, one has to go from Birgunj Bazaar to Kalaiya, the district headquarters of Bara. There is a temple of Gad",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2816%29.jpg/960px-Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Gadhimai_Temple_Gadhimai_Kalaiya_Bara_Nepal_Rajesh_Dhungana_(16).jpg",
+    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.717941,
+     27.773848
+    ]
+   },
+   "properties": {
+    "id": "commons-53132480",
+    "name": "Chautara, Sindhpalchok - panoramio",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Sindhupalchok",
+    "verified": false,
+    "source": "commons",
+    "note": "Chautara, Sindhpalchok",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chautara%2C_Sindhpalchok_-_panoramio.jpg/960px-Chautara%2C_Sindhpalchok_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Chautara,_Sindhpalchok_-_panoramio.jpg",
+    "photo_credit": "aabhash · CC BY-SA 3.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.71825,
+     27.826172
+    ]
+   },
+   "properties": {
+    "id": "commons-56725684",
+    "name": "Aphodius irregularis Westwood, 1839 (30838433342)",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Sindhupalchok",
+    "verified": false,
+    "source": "commons",
+    "note": "Family: Aphodiidae (Scarabaeidae) Size: 6.6 mm Location: Nepal, 12 km N of Chautara, Mt. Choche, 3000 m leg. F.Kleinfeld, 11.IV.1979, det. J.Schoenfeld, 1980; Coll. J.Schoenfeld Photo: U.Schmidt, 2016",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aphodius_irregularis_Westwood%2C_1839_%2830838433342%29.png/960px-Aphodius_irregularis_Westwood%2C_1839_%2830838433342%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Aphodius_irregularis_Westwood,_1839_(30838433342).png",
+    "photo_credit": "Udo Schmidt from Deutschland · CC BY-SA 2.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.496949,
+     29.430278
+    ]
+   },
+   "properties": {
+    "id": "commons-80058502",
+    "name": "पीपल चौतारी, वयलाःचौर, बैतडी",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Baitadi",
+    "verified": false,
+    "source": "commons",
+    "note": "पीपल चौतारी, वयलाःचौर, बैतडी",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A4%B2_%E0%A4%9A%E0%A5%8C%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%2C_%E0%A4%B5%E0%A4%AF%E0%A4%B2%E0%A4%BE%E0%A4%83%E0%A4%9A%E0%A5%8C%E0%A4%B0%2C_%E0%A4%AC%E0%A5%88%E0%A4%A4%E0%A4%A1%E0%A5%80.jpg/960px-%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A4%B2_%E0%A4%9A%E0%A5%8C%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%2C_%E0%A4%B5%E0%A4%AF%E0%A4%B2%E0%A4%BE%E0%A4%83%E0%A4%9A%E0%A5%8C%E0%A4%B0%2C_%E0%A4%AC%E0%A5%88%E0%A4%A4%E0%A4%A1%E0%A5%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A4%B2_%E0%A4%9A%E0%A5%8C%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80,_%E0%A4%B5%E0%A4%AF%E0%A4%B2%E0%A4%BE%E0%A4%83%E0%A4%9A%E0%A5%8C%E0%A4%B0,_%E0%A4%AC%E0%A5%88%E0%A4%A4%E0%A4%A1%E0%A5%80.jpg",
+    "photo_credit": "Nirajan pant · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.496949,
+     29.430278
+    ]
+   },
+   "properties": {
+    "id": "commons-80058714",
+    "name": "School building and the Var Pipal Chautari",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "pipal",
+    "district": "Baitadi",
+    "verified": false,
+    "source": "commons",
+    "note": "School building and the Var Pipal Chautari at Bhagauti village Baitadi, nepal",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/School_building_and_the_Var_Pipal_Chautari.jpg/960px-School_building_and_the_Var_Pipal_Chautari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:School_building_and_the_Var_Pipal_Chautari.jpg",
+    "photo_credit": "Nirajan pant · CC BY-SA 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.578687,
+     28.879003
+    ]
+   },
+   "properties": {
+    "id": "commons-82725565",
+    "name": "Godavari Kailali 7",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar_pipal",
+    "district": "Kailali",
+    "verified": false,
+    "source": "commons",
+    "note": "गोदावरीमा अवस्थित पिपल चौतारी, गोदावरी, कैलाली",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Godavari_Kailali_7.jpg/960px-Godavari_Kailali_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Godavari_Kailali_7.jpg",
+    "photo_credit": "Janak Bhatta · CC BY 3.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.578527,
+     28.878857
+    ]
+   },
+   "properties": {
+    "id": "commons-82725577",
+    "name": "Godavari Kailali 9",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "bar",
+    "district": "Kailali",
+    "verified": false,
+    "source": "commons",
+    "note": "गोदावरीमा अवस्थित मन्दिर र चौतारी, गोदावरी कैलाली",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Godavari_Kailali_9.jpg/960px-Godavari_Kailali_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Godavari_Kailali_9.jpg",
+    "photo_credit": "Janak Bhatta · CC BY 3.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.321396,
+     27.690809
+    ]
+   },
+   "properties": {
+    "id": "commons-89257653",
+    "name": "Martin Chautari",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kathmandu",
+    "verified": false,
+    "source": "commons",
+    "note": "This image covers a spectacular view of Martin Chautari premises, 27 Jeet Jung Marg, Thapathali, Kathmandu",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/82/Martin_Chautari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Martin_Chautari.jpg",
+    "photo_credit": "Amianogassi710 · CC BY-SA 4.0"
+   }
+  }
+ ]
+}
