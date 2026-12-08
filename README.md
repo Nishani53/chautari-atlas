@@ -12,8 +12,15 @@ Live at **https://nareshkhanal.com.np/chautari-atlas/** (GitHub Pages, served un
   - `data/chautaris.geojson`: community and field-verified pins (curated).
   - `data/osm_seed.geojson`: points pulled from OpenStreetMap by `scripts/fetch_osm.py`.
   - `data/commons_photos.geojson`: geotagged chautari photos from Wikimedia Commons (`scripts/fetch_commons.py`). A photo within 80 m of a pin is shown on that pin.
-  - If both are empty the map shows `data/demo.geojson` with a clear "sample pins" banner.
 - `.github/workflows/daily-refresh.yml` runs both imports every day at 00:17 UTC (and on demand from the Actions tab) and commits any changes. Pages redeploys on each commit, so the site updates itself with no manual work.
+
+## Built to run unattended
+
+- **No third-party actions.** The workflow uses only the runner's own `git`, `python3` and `gh`, so no action version can be deprecated out from under it. The scripts use only the Python standard library.
+- **Never goes quiet.** Every run commits `data/status.json`, which keeps the repository active so GitHub never disables the schedule for inactivity, and the workflow also re-enables itself each day.
+- **Keeps the last good data.** If a source is down, changes its API or suddenly returns less than half of what it did before, that source's file is left untouched and the map keeps showing yesterday's pins.
+- **Emails you only when it matters.** If the job fails, or a source has not refreshed for 7 days, the workflow opens one issue titled "Daily data refresh needs attention" (GitHub emails you about it), and closes it again by itself once things recover.
+- **Things outside GitHub that can still stop the site:** the `nareshkhanal.com.np` domain must be renewed (answer the .np registry's re-verification emails), and the GitHub account must stay active.
 
 ## Pin schema (GeoJSON Point properties)
 
@@ -26,7 +33,7 @@ Live at **https://nareshkhanal.com.np/chautari-atlas/** (GitHub Pages, served un
 | `species` | `bar_pipal`, `pipal`, `bar`, `unknown` |
 | `district` | one of the 77 districts |
 | `verified` | `true` once someone has visited and photographed it |
-| `source` | `osm`, `community`, `demo` |
+| `source` | `osm`, `commons`, `community` |
 | `osm_url`, `note` | optional |
 
 ## Run locally

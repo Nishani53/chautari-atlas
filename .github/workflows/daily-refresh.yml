@@ -1,3 +1,5 @@
+# Runs every day with no third-party actions, so nothing here can be deprecated
+# out from under it. Only the runner's own git, python3 and gh are used.
 name: Daily data refresh
 
 on:
@@ -6,10 +8,12 @@ on:
     - cron: "17 0 * * *"   # every day, 05:47 Nepal time
   push:
     branches: [main]
-    paths: ["scripts/**"]
+    paths: ["scripts/**", ".github/workflows/daily-refresh.yml"]
 
 permissions:
   contents: write
+  issues: write
+  actions: write
 
 concurrency:
   group: daily-refresh
@@ -18,26 +22,65 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: OpenStreetMap chautaris and bar/pipal trees
-        continue-on-error: true
-        run: python scripts/fetch_osm.py
-      - name: Wikimedia Commons geotagged photos
-        continue-on-error: true
-        run: python scripts/fetch_commons.py
-      - name: Commit changes
+      - name: Check out
         run: |
-          git add data/*.geojson
-          if git diff --cached --quiet; then
-            echo "Nothing new today."
-            exit 0
-          fi
+          git init -q -b main .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GH_REPO}.git"
+          git fetch -q --depth 1 origin main
+          git checkout -q main
+
+      - name: OpenStreetMap chautaris and bar/pipal trees
+        id: osm
+        continue-on-error: true
+        run: python3 scripts/fetch_osm.py
+
+      - name: Wikimedia Commons geotagged photos
+        id: commons
+        continue-on-error: true
+        run: python3 scripts/fetch_commons.py
+
+      - name: Health check
+        id: health
+        continue-on-error: true
+        run: python3 scripts/health.py
+
+      # Committing status.json every day also keeps the repository "active",
+      # so GitHub never switches off this schedule for inactivity.
+      - name: Commit
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Daily data refresh $(date -u +%F)"
-          git push
+          git add data/*.geojson data/status.json
+          git diff --cached --quiet && { echo "Nothing to commit."; exit 0; }
+          git commit -q -m "Daily data refresh $(date -u +%F)"
+          for i in 1 2 3; do
+            git pull -q --rebase --depth 1 origin main && git push -q origin main && exit 0
+            sleep 15
+          done
+          exit 1
+
+      - name: Keep this schedule switched on
+        continue-on-error: true
+        run: gh api -X PUT "repos/${GH_REPO}/actions/workflows/daily-refresh.yml/enable"
+
+      # One email-generating issue while something is broken; closed again on recovery.
+      - name: Open or close the "refresh is failing" issue
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          STALE: ${{ steps.health.outputs.stale }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Daily data refresh needs attention"
+          NUM=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty' || true)
+          if [ "$JOB_STATUS" != "success" ] || [ -n "$STALE" ]; then
+            BODY=$(printf 'The automatic refresh of the Chautari Atlas has a problem. The map keeps showing the last good data until it is fixed.\n\n%s\n\nJob status: %s\nRun log: %s\n' "${STALE:-No source is stale yet.}" "$JOB_STATUS" "$RUN_URL")
+            if [ -n "$NUM" ]; then gh issue comment "$NUM" --body "$BODY"; else gh issue create --title "$TITLE" --body "$BODY"; fi
+          elif [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "Refresh is healthy again ($RUN_URL)."
+          fi

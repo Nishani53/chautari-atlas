@@ -48,15 +48,37 @@ area["ISO3166-1"="NP"][admin_level=2]->.np;
 out center tags;
 """
 
-# Things that match the name regex but are not chautaris.
-SKIP_TAGS = {
-    ("place", None), ("boundary", None), ("admin_level", None),
-    ("highway", "bus_stop"), ("shop", None), ("office", None),
-    ("amenity", "school"), ("amenity", "bank"), ("amenity", "restaurant"),
-    ("amenity", "cafe"), ("tourism", "hotel"), ("tourism", "guest_house"),
-    ("landuse", None), ("building", None),
-}
 SKIP_STATUS_PREFIXES = ("razed:", "removed:", "demolished:", "destroyed:", "was:")
+# Keys that mark a business, building or place that merely carries the name
+# (Chautara is also a town in Sindhupalchok, and many shops are named after chautaris).
+NOT_CHAUTARI_KEYS = {"shop", "office", "craft", "healthcare", "tourism", "highway", "railway", "aeroway",
+                     "public_transport", "place", "boundary", "admin_level", "landuse", "power", "telecom"}
+OK_AMENITY = {"chautari", "shelter", "bench", "place_of_worship", "drinking_water"}
+NOT_CHAUTARI_NAME = re.compile(
+    r"hotel|lodge|resort|restaurant|khaja|cafe|caf\u00e9|school|college|campus|bank|cooperative|sahakari|"
+    r"bus|park|pharmacy|medical|store|shop|suppl|hospital|clinic|tower|hall|office|chowk|bazar|bazaar|"
+    r"municipality|nagarpalika|gaunpalika|ward|road|marg|club|academy|hardware|traders|enterprises|"
+    r"pasal|पसल|होटल|विद्यालय|बैंक|सहकारी|नगरपालिका|गाउँपालिका|चोक",
+    re.I,
+)
+
+
+def safe_write(path, fc, min_ratio=0.5):
+    """Write fc to path only if it looks sane; otherwise keep the last good file.
+
+    A source that changes its API, or answers with an error page, usually returns
+    far fewer results than before. Refuse to shrink the data by more than half.
+    """
+    new = len(fc["features"])
+    try:
+        old = len(json.loads(path.read_text()).get("features", []))
+    except Exception:
+        old = 0
+    if old >= 20 and new < old * min_ratio:
+        raise SystemExit(f"Refusing to replace {old} features with {new} in {path.name}; keeping the last good data.")
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(fc, ensure_ascii=False, indent=1) + "\n")
+    tmp.replace(path)
 
 
 def overpass(query):
@@ -125,18 +147,23 @@ def species_of(tags):
 
 
 def skip(tags):
-    for k, v in tags.items():
-        if k.startswith(SKIP_STATUS_PREFIXES):
-            continue
-        if (k, None) in SKIP_TAGS or (k, v) in SKIP_TAGS:
-            if tags.get("amenity") not in ("chautari", "shelter", "bench") and tags.get("natural") != "tree":
-                return True
-    return False
+    if tags.get("natural") == "tree" or tags.get("amenity") in ("chautari", "shelter", "bench") or "chautari" in tags:
+        return False
+    if any(k in tags for k in NOT_CHAUTARI_KEYS):
+        return True
+    if "amenity" in tags and tags["amenity"] not in OK_AMENITY:
+        return True
+    if "building" in tags and tags.get("amenity") not in OK_AMENITY:
+        return True
+    names = " ".join(str(tags.get(k, "")) for k in ("name", "name:en", "name:ne"))
+    return bool(NOT_CHAUTARI_NAME.search(names))
 
 
 def main():
     print("Querying Overpass for Nepal…", file=sys.stderr)
     data = overpass(QUERY)
+    if "elements" not in data:
+        raise SystemExit(f"Unexpected Overpass answer: {str(data)[:300]}")
     districts = load_districts()
     feats, seen = [], set()
     for el in data.get("elements", []):
@@ -179,7 +206,7 @@ def main():
         },
         "features": feats,
     }
-    OUT.write_text(json.dumps(fc, ensure_ascii=False, indent=1) + "\n")
+    safe_write(OUT, fc)
     kinds = {}
     for f in feats:
         kinds[f["properties"]["kind"]] = kinds.get(f["properties"]["kind"], 0) + 1

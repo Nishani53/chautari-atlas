@@ -15,7 +15,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_osm import load_districts, district_of, species_of  # noqa: E402
+from fetch_osm import load_districts, district_of, species_of, safe_write  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "commons_photos.geojson"
@@ -39,7 +39,7 @@ def api(params):
         except Exception as e:
             print(f"  Commons request failed ({e}), retrying", file=sys.stderr)
             time.sleep(5 * (attempt + 1))
-    return {}
+    raise SystemExit("Wikimedia Commons did not answer after 3 tries; keeping the last good data.")
 
 
 def search(term):
@@ -91,7 +91,8 @@ def main():
                     "name_ne": "",
                     "kind": "chautari" if re.search(r"chautar|चौतार", text, re.I) else "tree_candidate",
                     "status": "intact",
-                    "species": species_of({"name": text}),
+                    # Only trust strong words for the tree; "bar" alone is too common in captions.
+                    "species": species_of({"name": re.sub(r"\\bbar\\b", "", text, flags=re.I)}),
                     "district": dist,
                     "verified": False,
                     "source": "commons",
@@ -102,12 +103,18 @@ def main():
                 },
             })
         time.sleep(1)
-    feats.sort(key=lambda f: f["properties"]["id"])
-    OUT.write_text(json.dumps({
+    # Many photos are of the same spot: keep one pin per ~80 m, the first found.
+    kept = []
+    for f in feats:
+        x, y = f["geometry"]["coordinates"]
+        if all(((x - k["geometry"]["coordinates"][0]) * 98000) ** 2 + ((y - k["geometry"]["coordinates"][1]) * 110540) ** 2 > 80 ** 2 for k in kept):
+            kept.append(f)
+    feats = sorted(kept, key=lambda f: f["properties"]["id"])
+    safe_write(OUT, {
         "type": "FeatureCollection",
         "metadata": {"source": "Wikimedia Commons (each photo under its own licence)", "fetched": date.today().isoformat(), "count": len(feats)},
         "features": feats,
-    }, ensure_ascii=False, indent=1) + "\n")
+    })
     print(f"Wrote {len(feats)} geotagged photos to {OUT.relative_to(ROOT)}", file=sys.stderr)
 
 

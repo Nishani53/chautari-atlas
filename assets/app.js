@@ -229,7 +229,7 @@
 
   // ---------- data ----------
   const get = (u) => fetch(u, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  Promise.all([get('data/districts.geojson'), get('data/chautaris.geojson'), get('data/osm_seed.geojson'), get('data/commons_photos.geojson')]).then(async ([d, mine, osm, photos]) => {
+  Promise.all([get('data/districts.geojson'), get('data/chautaris.geojson'), get('data/osm_seed.geojson'), get('data/commons_photos.geojson'), get('data/status.json')]).then(([d, mine, osm, photos, status]) => {
     if (d) {
       districtLayer = L.geoJSON(d, { style: districtStyle }).addTo(map);
       const names = d.features.map((f) => f.properties.district).sort();
@@ -248,15 +248,10 @@
       if (host) Object.assign(host.properties, { photo: ph.properties.photo, photo_page: ph.properties.photo_page, photo_credit: ph.properties.photo_credit });
       else feats.push(ph);
     });
-    const dates = [osm, photos].map((x) => x && x.metadata && x.metadata.fetched).filter(Boolean).sort();
-    if (dates.length) {
-      const [y, m, dd] = dates[dates.length - 1].split('-').map(Number);
-      $('live').textContent = 'Updated ' + new Date(y, m - 1, dd).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
-    }
-    if (!feats.length) {
-      const demo = await get('data/demo.geojson');
-      feats = (demo && demo.features) || [];
-      if (feats.length) note('These are sample pins. Real pins replace them after the first daily import.');
+    const last = (status && status.checked) || [osm, photos].map((x) => x && x.metadata && x.metadata.fetched).filter(Boolean).sort().pop();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(last || '')) {
+      const [y, m, dd] = last.split('-').map(Number);
+      $('live').textContent = 'Checked ' + new Date(y, m - 1, dd).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
     }
     all = feats.filter((f) => f.geometry && f.geometry.type === 'Point').map((f) => ({ f, m: markerFor(f) }));
     render();
