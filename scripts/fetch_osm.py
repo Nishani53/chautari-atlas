@@ -11,6 +11,7 @@ trees. Named chautaris become "chautari" points; bare trees become
 "tree_candidate" points that still need someone to confirm a platform exists.
 """
 import json
+import os
 import re
 import sys
 import time
@@ -74,7 +75,8 @@ def safe_write(path, fc, min_ratio=0.5):
         old = len(json.loads(path.read_text()).get("features", []))
     except Exception:
         old = 0
-    if old >= 20 and new < old * min_ratio:
+    # ALLOW_SHRINK is set when the scripts themselves change (a deliberate new filter).
+    if old >= 20 and new < old * min_ratio and not os.environ.get("ALLOW_SHRINK"):
         raise SystemExit(f"Refusing to replace {old} features with {new} in {path.name}; keeping the last good data.")
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(fc, ensure_ascii=False, indent=1) + "\n")
@@ -85,7 +87,7 @@ def overpass(query):
     body = urllib.parse.urlencode({"data": query}).encode()
     last = None
     for url in ENDPOINTS:
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 req = urllib.request.Request(
                     url, data=body, headers={"User-Agent": "chautari-atlas/0.1 (open data map)"}
@@ -95,7 +97,7 @@ def overpass(query):
             except Exception as e:  # try the next mirror
                 last = e
                 print(f"  {url} failed ({e}); retrying", file=sys.stderr)
-                time.sleep(10 * (attempt + 1))
+                time.sleep(30 * (attempt + 1))
     raise SystemExit(f"All Overpass endpoints failed: {last}")
 
 

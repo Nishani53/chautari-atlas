@@ -26,6 +26,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      # A push that changes the scripts is a deliberate change, so let it shrink the data.
+      ALLOW_SHRINK: ${{ github.event_name == 'push' && '1' || '' }}
     steps:
       - name: Check out
         run: |
