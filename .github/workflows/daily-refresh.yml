@@ -36,17 +36,6 @@ jobs:
           git fetch -q --depth 1 origin main
           git checkout -q main
 
-      # The header photo is fetched once and kept in the repo, so the site never
-      # depends on Wikimedia's servers for it.
-      - name: Header photo (once)
-        continue-on-error: true
-        run: |
-          [ -s assets/hero.jpg ] && exit 0
-          curl -fsSL --retry 3 -A "chautari-atlas/1.0 (https://github.com/Nishani53/chautari-atlas)" \
-            -o assets/hero.jpg \
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Chautari%2C_Dana%2CNepal--0553.jpg/1280px-Chautari%2C_Dana%2CNepal--0553.jpg"
-          file assets/hero.jpg | grep -q JPEG || rm -f assets/hero.jpg
-
       - name: OpenStreetMap chautaris and bar/pipal trees
         id: osm
         continue-on-error: true
@@ -69,7 +58,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/*.geojson data/status.json
-          [ -s assets/hero.jpg ] && git add assets/hero.jpg
           git diff --cached --quiet && { echo "Nothing to commit."; exit 0; }
           git commit -q -m "Daily data refresh $(date -u +%F)"
           for i in 1 2 3; do

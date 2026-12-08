@@ -34,10 +34,10 @@ a{color:inherit}
 .grip{display:none}
 .head{position:relative;height:210px;flex:none;overflow:hidden;color:#fff;
   background:linear-gradient(160deg,#ff8a2a 0%,#c8541a 38%,#2f6b3f 75%,#1e4a33 100%)}
-.hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block}
+.hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 100%;display:block}
 .head::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(180deg,rgb(242 107 29/.28) 0%,rgb(242 107 29/0) 38%,rgb(12 28 20/.15) 55%,rgb(12 28 20/.78) 100%)}
-.title{position:absolute;left:22px;bottom:30px;right:22px;z-index:1;text-shadow:0 2px 12px rgb(0 0 0/.5)}
+  background:linear-gradient(180deg,rgb(12 28 20/0) 55%,rgb(12 28 20/.55) 100%)}
+.title{position:absolute;left:22px;bottom:18px;right:22px;z-index:1;text-shadow:0 2px 12px rgb(0 0 0/.5)}
 .head h1{margin:0;font-size:36px;line-height:1.02;font-weight:800;letter-spacing:-.01em}
 .head .ne{margin:2px 0 0;font-size:19px;font-weight:500;color:#ffc58a}
 .credit{position:absolute;right:10px;bottom:8px;z-index:1;font-size:11px;color:#fffc;text-decoration:none;text-shadow:0 1px 4px #000a}
@@ -145,10 +145,11 @@ dialog::backdrop{background:rgb(10 20 15/.5)}
   .leaflet-control-zoom{display:none}
   .panel{position:absolute;left:8px;right:8px;bottom:8px;max-height:72dvh;gap:12px;border:0;border-radius:22px;
     box-shadow:0 10px 40px rgb(0 0 0/.35);z-index:700;transition:max-height .3s ease;overscroll-behavior:contain;padding-bottom:16px}
-  .panel.min{max-height:252px;overflow:hidden}
+  .panel.min{max-height:272px;overflow:hidden}
   .grip{display:block;position:absolute;top:0;left:0;right:0;z-index:3;height:30px;width:100%;border:0;background:none;cursor:pointer}
   .grip::after{content:"";display:block;width:46px;height:5px;border-radius:3px;background:#fffd;margin:9px auto 0;box-shadow:0 1px 4px #0006}
-  .head{height:128px;border-radius:22px 22px 0 0}
+  .head{height:150px;border-radius:22px 22px 0 0}
+  .hero{object-position:80% 75%}
   .title{left:16px;bottom:16px}
   .head h1{font-size:28px}
   .head .ne{font-size:16px}
