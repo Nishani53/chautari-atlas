@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "sources": {
   "OpenStreetMap": {
-   "last_success": "2026-12-09",
+   "last_success": "2026-12-13",
    "count": 577
   },
   "Wikimedia Commons": {
-   "last_success": "2026-12-12",
+   "last_success": "2026-12-13",
    "count": 2
   }
  }
