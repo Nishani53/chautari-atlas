@@ -2,35 +2,10 @@
  "type": "FeatureCollection",
  "metadata": {
   "source": "Wikimedia Commons (each photo under its own licence)",
-  "fetched": "2026-12-23",
-  "count": 2
+  "fetched": "2026-12-24",
+  "count": 1
  },
  "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     83.0469,
-     27.5518
-    ]
-   },
-   "properties": {
-    "id": "commons-112988774",
-    "name": "Kapildham Sahitya Chautari Bangangaga Municipility Ward No. 7 Kapilbastu Lumbini Zone Nepa",
-    "name_ne": "",
-    "kind": "chautari",
-    "status": "intact",
-    "species": "unknown",
-    "district": "Kapilvastu",
-    "verified": false,
-    "source": "commons",
-    "note": "Kapildastu is located in Banganga Municipality-7, Kapilvastu district. Which has been named Kapildham Sahitya Chautari. After entering Kapilvastu district from Mahendra Highway, the longest highway in Nepal. Coming from Bangai or Motipur, coming from Eastern Nepal to the right, c",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%282%29.jpg/960px-Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Kapildham_Sahitya_Chautari_Bangangaga_Municipility_Ward_No._7_Kapilbastu_Lumbini_Zone_Nepal_Rajesh_Dhungana_(2).jpg",
-    "photo_credit": "Rajesh Dhungana · CC BY-SA 4.0"
-   }
-  },
   {
    "type": "Feature",
    "geometry": {
@@ -41,18 +16,18 @@
     ]
    },
    "properties": {
-    "id": "commons-80058714",
-    "name": "School building and the Var Pipal Chautari",
+    "id": "commons-80058502",
+    "name": "पीपल चौतारी, वयलाःचौर, बैतडी",
     "name_ne": "",
     "kind": "chautari",
     "status": "intact",
-    "species": "pipal",
+    "species": "unknown",
     "district": "Baitadi",
     "verified": false,
     "source": "commons",
-    "note": "School building and the Var Pipal Chautari at Bhagauti village Baitadi, nepal",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/School_building_and_the_Var_Pipal_Chautari.jpg/960px-School_building_and_the_Var_Pipal_Chautari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:School_building_and_the_Var_Pipal_Chautari.jpg",
+    "note": "पीपल चौतारी, वयलाःचौर, बैतडी",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A4%B2_%E0%A4%9A%E0%A5%8C%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%2C_%E0%A4%B5%E0%A4%AF%E0%A4%B2%E0%A4%BE%E0%A4%83%E0%A4%9A%E0%A5%8C%E0%A4%B0%2C_%E0%A4%AC%E0%A5%88%E0%A4%A4%E0%A4%A1%E0%A5%80.jpg/960px-%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A4%B2_%E0%A4%9A%E0%A5%8C%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%2C_%E0%A4%B5%E0%A4%AF%E0%A4%B2%E0%A4%BE%E0%A4%83%E0%A4%9A%E0%A5%8C%E0%A4%B0%2C_%E0%A4%AC%E0%A5%88%E0%A4%A4%E0%A4%A1%E0%A5%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A4%B2_%E0%A4%9A%E0%A5%8C%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80,_%E0%A4%B5%E0%A4%AF%E0%A4%B2%E0%A4%BE%E0%A4%83%E0%A4%9A%E0%A5%8C%E0%A4%B0,_%E0%A4%AC%E0%A5%88%E0%A4%A4%E0%A4%A1%E0%A5%80.jpg",
     "photo_credit": "Nirajan pant · CC BY-SA 4.0"
    }
   }
