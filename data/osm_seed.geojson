@@ -2,8 +2,8 @@
  "type": "FeatureCollection",
  "metadata": {
   "source": "OpenStreetMap contributors, ODbL 1.0",
-  "fetched": "2026-12-30",
-  "count": 577
+  "fetched": "2026-12-31",
+  "count": 578
  },
  "features": [
   {
@@ -532,6 +532,29 @@
     "verified": false,
     "source": "osm",
     "osm_url": "https://www.openstreetmap.org/node/14073012706",
+    "note": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.310407,
+     27.761163
+    ]
+   },
+   "properties": {
+    "id": "osm-n14533860536",
+    "name": "Phutung Nagpokhari Chautari",
+    "name_ne": "",
+    "kind": "chautari",
+    "status": "intact",
+    "species": "unknown",
+    "district": "Kathmandu",
+    "verified": false,
+    "source": "osm",
+    "osm_url": "https://www.openstreetmap.org/node/14533860536",
     "note": ""
    }
   },
