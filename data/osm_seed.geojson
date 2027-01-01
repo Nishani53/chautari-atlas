@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "metadata": {
   "source": "OpenStreetMap contributors, ODbL 1.0",
-  "fetched": "2026-12-31",
+  "fetched": "2027-01-01",
   "count": 578
  },
  "features": [
@@ -13029,8 +13029,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     84.810696,
-     27.541601
+     84.810728,
+     27.541573
     ]
    },
    "properties": {
